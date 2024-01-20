@@ -1,4 +1,4 @@
-# Plant Zombwish
+# Plant VS Zombwish
 
 ## Table des matières
 1. [Notion de MVC](#notion-de-mvc)
