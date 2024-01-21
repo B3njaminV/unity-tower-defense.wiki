@@ -113,10 +113,10 @@ MVC est un modèle architectural selon lequel une application doit être divisé
 
 L'ecosystème d'Unity est d'un niveau d'abstraction très élevé et est imaginé pour que chaque élément visuel du jeu soit créé dans l'éditeur sous forme de `GameObject`. Ce dernier aura ensuite des composants dont certains sont gérés par le moteur graphique et physique et d'autres seront entièrement écrits par le développeur.
 
-Toutes ces spécificités rendent l'archutecture MVC difficilement applicable en tant que tel et nécéssite une petite adaptation sémentique.
+Toutes ces spécificités rendent l'architecture MVC difficilement applicable en tant que tel et nécéssite une petite adaptation sémentique.
 
 Pour notre projet, nous avons donc fait des recherches sur la possibilité d'utiliser un MVC sous Unity, et ceci se présente comme tel : 
-Chaque élément physique du jeu (`GameObject`) peut être controllé à l'aide d'un model, d'une vue et d'un controller, mais puisque la vue est entièrement gérée par le moteur, le script de vue servira à toute interaction avec les autres composants de l'objet. (modification du composant `Transform` pour changer la rotation, du omposant `RigidBody` pour lui appliquer une force ou un déplacement etc.).
+Chaque élément physique du jeu (`GameObject`) peut être controllé à l'aide d'un model, d'une vue et d'un controller, mais puisque la vue est entièrement gérée par le moteur, le script de vue servira à toute interaction avec les autres composants de l'objet. (modification du composant `Transform` pour changer la rotation, du composant `RigidBody` pour lui appliquer une force ou un déplacement etc.).
 
 C'est ainsi que nous avons mis en place cette architecture, par exmple avec les **plantes**, les **zombies** : 
 
