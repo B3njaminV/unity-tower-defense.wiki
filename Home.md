@@ -187,7 +187,14 @@ Dans notre cas, nous avons logiquement opté pour la façade afin de dissocier n
 
 ![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/1281c179-4af0-4a25-b442-04f0e5650ec6)
 
-### **Observer/Observable**
+### **Publisher/Subscriber**
+
+Le patron Observateur ou Publisher/Subscriber permet à une entité de s'abonner aux évênements d'une seconde.
+Dans notre cas, nous ne souhaitions pas lier les `ZombieController` et `PlantCOntroller` à leur systeme de vie par héritage car comme le conseille le principe de la **substitution de Liskov**, ici, nos deux controllers sont des controllers de mouvements et d'animations et n'ont donc pas de rapport avec le systeme de vie.
+
+Il fallait donc un moyen d'abonner leur comportement aux evênements de leurs points de vie.
+
+![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/d24920de-edfc-4fb6-b8a3-5151fdef84ba)
 
 ## Points techniques intéressants
 
