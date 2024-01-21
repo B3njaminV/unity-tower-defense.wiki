@@ -2,6 +2,16 @@
 
 ## Introduction
 
+Ce projet a été réalisé dans le cadre du cours d'architecture logicielle du master 1 d'informatique de l'université Côte d'Azur.  
+
+Le but est de réaliser un jeu de type "tower-defense", autrement dit, un jeu graphique en 2d dans lequel des ennemies tentent d'acceder à une zone précise, et où le joueur doit poser stratégiquement ses défenses pour repousser ces vagues.  
+
+Les autres consignes étaient : 
+* utiliser une architecture MVC
+* implémenter au moins 4 design-patterns connus
+
+Le choix de la technologie étant libre, nous avons décidé de choisir Unity (C#) pour sa facilité de création dans le domaine des jeux vidéos.
+
 ## Table des matières
 1. [Présentation du jeu](#présentation-du-jeu)
 2. [Présentation globale d'Unity](#présentation-globale-dunity)
