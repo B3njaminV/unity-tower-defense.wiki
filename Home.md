@@ -1,20 +1,35 @@
-# Plant VS Zombwish
+# Plant VS ZombWish
+
+## Introduction
 
 ## Table des matières
-1. [Notion de MVC](#notion-de-mvc)
-2. [Patterns du Projet](#patrons-de-conception)
+1. [Présentation du jeu](#presentation-du-jeu)
+2. [Présentation globale d'Unity]
+3. [Les design patterns utilisés par Unity]
+4. [Notions générales de MVC](#notions-générales-de-mvc)
+5. [Le MVC sous Unity]
+6. [Design-patterns implémentés](#patrons-de-conception)
     1. [Singleton](#singleton)
     2. [Etat](#etat)
     3. [Strategie](#strategy)
     3. [Builder](#builder)
+## Présentation du jeu
 
-## Notion de MVC
+## Présentation globale d'Unity
+
+## Les design patterns utilisés par Unity
+
+## 
+
+## Notions générales de MVC
 Ce projet respect la notion de modèle-vue-contrôleur (MVC), qui est un modèle architectural qui divise l'application en 3 composants :
 - **Modèle (Model):** Représente les données et la logique métier.
 - **Vue (View):** Gère l'affichage des données et communique avec le modèle.
 - **Contrôleur (Controller):** Gère les entrées utilisateurs et met à jour le modèle et la vue.
 
-## Patrons de conception
+## Le MVC sous Unity
+
+## Design-patterns implémentés
 Dans le cadre de ce projet, plusieurs patterns (ou patrons) ont été mis en œuvre pour résoudre des problèmes spécifiques et améliorer la conception globale.
 
 ### Singleton
