@@ -78,8 +78,22 @@ Voici quelques visuels de l'editeur afin de comprendre sa simplicité d'utilisat
 
 * Vue de la scene de jeu globale : 
 ![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/e32d1aea-7b15-4970-9968-f2f17223c9fd)
+
+Chaque object graphique (onglet `Hierarchy`) peut posséder plusieurs scripts (visibles dans l'onglet `Inspector`) dont certains sont gérés par le moteur Unity, comme par exemple le `Transform` gérant la position de l'objet dans l'espace ; ou encore des scripts que l'on écrit nous même comme ici `Lifable Controller`.
+
+Certaines directives C# permettent de rendre les attributs éditables dans l'inspecteur :  
+
+<p float="left">
+    <img src="https://github.com/B3njaminV/unity-tower-defense/assets/62748084/7aa4a919-5887-48a8-89f4-7d7f940ca4a7" width="500"/>
+    <img src="https://github.com/B3njaminV/unity-tower-defense/assets/62748084/979bf2c9-c502-4bcc-9b6b-18da9f55c277" width="500"/>
+</p>
+
+
+
 * Ecran permettant de gérer les animations :
 ![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/62aba176-8fe3-401e-9f58-05e12c7486a9)
+
+
 
 
 ## Les design patterns utilisés par Unity
