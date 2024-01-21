@@ -89,7 +89,7 @@ Certaines directives C# permettent de rendre les attributs éditables dans l'ins
 </p>
 
 * Il est enfin possible de sauvegarder dans les fichiers du jeu (souvent dans le dossier `Prefabs`) un objet entier pré-paramétré comme par exemple ici : nos 4 plantes avec chacune, son image, son animation, ses scripts et ses propres sets de paramètres.
-(On peut donc enregistrer la même plante avec seulement une valeur de vie différente)
+(On peut donc enregistrer la même plante avec seulement une valeur de vie différente). Ces `prefabs` pourront ensuite être instanciés directement via le code, à la volée.
 
 <img src="https://github.com/B3njaminV/unity-tower-defense/assets/62748084/7e792f86-684b-4045-acd8-2e73ef740c78" width="600"/>
 
