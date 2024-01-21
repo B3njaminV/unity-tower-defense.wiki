@@ -175,7 +175,7 @@ Dans notre cas, nous avons décidé de l'utiliser pour la sauvegarde de notre je
 
 Nous l'avons implémenté de cette façon : 
 
-![Diagramme3 drawio](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/cde8e2e9-311b-483a-b493-1b1a520482ac)
+![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/407d35bd-ea00-4920-a3c5-e69b858bb1bf)
 
 Ainsi, le comportement actuel est de sauvegarder grâces aux outils de Unity, mais dans le cas où l'on souhaiterais créer une petite librairie avec d'autres types de sauvegarde (xml, json etc...) cela serait possible sans modification grâce à l'injection de dépendance.
 
