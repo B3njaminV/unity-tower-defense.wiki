@@ -50,27 +50,27 @@ Voici maintenant quelques visuels du jeu :
 
 ## Présentation globale d'Unity
 
-Bienvenue dans l'univers captivant d'Unity, l'un des moteurs de jeux les plus polyvalents et puissants utilisés par des millions de développeurs à travers le monde. Unity est bien plus qu'une simple plateforme de développement de jeux ; c'est un écosystème complet qui offre des fonctionnalités avancées, ainsi qu'une flexibilité et une accessibilité importantes.
+Unity est l'un des moteurs de jeux les plus polyvalents et puissants utilisés par des millions de développeurs à travers le monde. C'est un écosystème complet qui offre des fonctionnalités avancées, ainsi qu'une flexibilité et une accessibilité importantes.
 
 Voici les principaux atouts de cette technologie :
 
-* **1. Interface Intuitive et Conviviale** : 
-Unity se distingue par son interface utilisateur intuitive qui facilite la prise en main, même pour les développeurs novices. Grâce à un éditeur visuel convivial, il est possible de manipuler les éléments du jeu en temps réel, accélérant ainsi le processus de développement et permettant une itération rapide.
+* **1. Interface Intuitive** : 
+Unity se distingue par son interface utilisateur intuitive qui facilite la prise en main, même pour les développeurs novices. Grâce à un éditeur visuel simple, il est possible de manipuler les éléments du jeu en temps réel, accélérant ainsi le processus de développement et permettant une itération rapide.
 
 * **2. Multiplateforme** :
-L'un des atouts majeurs d'Unity est sa capacité à déployer des jeux sur une multitude de plateformes. Que ce soit sur PC, consoles, appareils mobiles, réalité virtuelle ou augmentée, Unity offre une portabilité exceptionnelle, cela permet aux développeurs de toucher un large public sans avoir à réécrire le code à partir de zéro.
+L'un des atouts majeurs d'Unity est sa capacité à déployer des jeux sur une multitude de plateformes. Que ce soit sur PC, consoles, appareils mobiles, web... Unity offre une portabilité importante, cela permet aux développeurs de toucher un large public sans avoir à réécrire le code à partir de zéro.
 
 * **3. Moteur Graphique Puissant** :
-Unity propose un moteur graphique de pointe qui permet la création de jeux aussi bien en 2D qu'en 3D. Avec un rendu réaliste, des effets visuels avancés et un support pour les dernières technologies graphiques.
+Unity propose un moteur graphique performant qui permet la création de jeux aussi bien en 2D qu'en 3D. Avec un rendu réaliste, des effets visuels avancés et un support pour les dernières technologies graphiques.
 
 * **4. Moteur Physique Robuste** :
-Unity intègre un moteur physique robuste qui permet la simulation réaliste du mouvement, des collisions et des interactions dans le monde virtuel du jeu. Que ce soit pour des simulations de véhicules, des effets de physique avancés ou des interactions environnementales, le moteur physique d'Unity offre des possibilités étendues pour créer des expériences de jeu authentiques.
+Unity intègre un moteur physique robuste qui permet la simulation réaliste du mouvement, des collisions et des interactions dans le monde virtuel du jeu. Que ce soit pour des simulations de véhicules, des effets de physique avancés ou des interactions environnementales.
 
 * **5. Scripting avec C#** :
 Unity utilise le langage de programmation C# pour le scripting, offrant une syntaxe moderne. Cela simplifie le développement et permet aux développeurs d'utiliser un langage populaire et bien documenté.
 
 * **6. Communauté Active** :
-Rejoindre la communauté Unity signifie bénéficier du support constant de millions de développeurs. Les forums, les tutoriels et les ressources en ligne abondent, offrant une assistance précieuse pour résoudre des problèmes spécifiques et élargir ses compétences.
+Unity permet de bénéficier du support constant de millions de développeurs. Les forums, les tutoriels et les ressources en ligne sont nombreux.
 
 En résumé, Unity est bien plus qu'un simple moteur de jeux ; c'est une plateforme complète qui encourage la créativité, facilite le développement multiplateforme et offre des fonctionnalités avancées pour concrétiser ses idées de jeux les plus ambitieuses.
 
@@ -96,8 +96,6 @@ Certaines directives C# permettent de rendre les attributs éditables dans l'ins
 * Ecran permettant de gérer les animations :
 
 ![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/62aba176-8fe3-401e-9f58-05e12c7486a9)
-
-
 
 
 ## Les design patterns utilisés par Unity
