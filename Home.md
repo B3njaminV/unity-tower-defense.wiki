@@ -144,7 +144,7 @@ Le patron singleton permet de garantir qu'une classe n'a qu'une seule instance e
 Le patron état permet à un objet de modifier son comportement, quand son état interne change. Tout se passe comme si l'objet changeait de classe.
 Il peut être utile d'utiliser ce patron quand le comportement d'un objet dépend de son état, et que son comportement doit changer dynamiquement en fonction de cet état.
 
-![State-pattern](https://github.com/B3njaminV/unity-tower-defense/assets/41966770/853848fa-3098-4684-aa35-80347cefc62d)
+![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/9182d6c7-bd38-40bf-a5e6-3777e7121428)
 
 Dans notre cas, nous avons décidé d'implémenter ce patron pour la gestion des musiques du jeu pour plusieurs raisons :
 
