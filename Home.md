@@ -195,6 +195,6 @@ Dans notre cas, nous avons logiquement opté pour la façade afin de dissocier n
 
 Plusieurs ressources extérieures ont été utilisées afin d'accélérer le développement et nous remercions leurs auteurs : 
 * le script [auto-letter-box](https://assetstore.unity.com/packages/tools/camera/auto-letterbox-56814) permettant de forcer le ratio de la caméra principale.
-* les [assets de zombie](https://assetstore.unity.com/packages/2d/characters/2d-animated-zombie-184521) permettant d'ajouter rapidement des ennemis d'une bonne qualité visuelle.
+* les [assets graphiques de zombie](https://assetstore.unity.com/packages/2d/characters/2d-animated-zombie-184521) permettant d'ajouter rapidement des ennemis d'une bonne qualité visuelle.
 
 Les autres visuels du jeux ont été réalisés à partir de captures d'écrans du jeu `Plantes Vs Zombies` et les animations ont été produites image par image avec photoshop.
