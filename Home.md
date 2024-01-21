@@ -132,8 +132,7 @@ C'est ainsi que nous avons mis en place cette architecture, par exmple avec les 
 
 Ou encore la gestion de leur **vie** : 
 
-![Diagramme2 drawio](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/77aad6f3-49f1-42d8-96e7-f0c36f51d01c)
-
+![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/61aa8d13-0cd0-44f2-9031-00dd66cb9dcb)
 
 ## Design-patterns implémentés
 Dans le cadre de ce projet, plusieurs patterns (ou patrons) ont été mis en œuvre pour résoudre des problèmes spécifiques et améliorer la conception globale.
