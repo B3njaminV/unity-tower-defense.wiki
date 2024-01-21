@@ -169,7 +169,7 @@ Nous l'avons implémenté de cette façon :
 
 ![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/407d35bd-ea00-4920-a3c5-e69b858bb1bf)
 
-Ainsi, le comportement actuel est de sauvegarder grâces aux outils de Unity, mais dans le cas où l'on souhaiterais créer une petite librairie avec d'autres types de sauvegarde (xml, json etc...) cela serait possible sans modification grâce à l'injection de dépendance.
+Ainsi, le comportement actuel est de sauvegarder grâces aux outils de Unity, mais dans le cas où l'on souhaiterais créer une petite librairie avec d'autres types de sauvegarde (xml, json etc...) cela serait possible sans modification en écrivant une nouvelle classe concrète et en utilisant une injection de dépendance.
 
 ### **Façade**
 
