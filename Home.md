@@ -143,7 +143,9 @@ Dans le cadre de notre jeu, c'est le `GameManager` qui en est un.
 
 Effectivement, c'est un des seuls éléments qui doit rester chargé dans les différentes scenes (menu principal et phase de jeu) et de ce fait, son instance doit pouvoir etre accessible facilement et grantir son caractère unique. Notons que sur Unity, les classes étandant `MonoBehaviour` ne peuvent être créées que par le moteur lui meme. Le fait de rendre le constructeur privé ne suffit pas à être certain qu'aucune autre instance ne soit créée, il faut donc adapter le pattern singleton comme suit : 
 
-![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/6e4e53c3-b29e-4a91-9fa8-d5ce2ca12bf4)
+<img src="https://github.com/B3njaminV/unity-tower-defense/assets/62748084/6e4e53c3-b29e-4a91-9fa8-d5ce2ca12bf4" width=400 />
+
+On peut observer que les mécanisme est dans  la méthode `Awake` éxécutée automatiquement par le moteur Unity juste après la création de l'instance. La mention `DontDestroyOnLoad()` permet de conserver cette instance entre les différentes scènes. 
 
 ### Etat
 Le patron état permet à un objet de modifier son comportement, quand son état interne change. Tout se passe comme si l'objet changeait de classe.
