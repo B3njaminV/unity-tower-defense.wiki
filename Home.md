@@ -169,6 +169,16 @@ On peut basculer dynamiquement le comportement d'un objet en fonction de son ét
 
 ### **Strategie**
 
+Le patron de conception stratégie permet de prendre une classe dotée d’un comportement spécifique mais qui l’exécute de différentes façons, et de décomposer ses algorithmes en classes séparées appelées stratégies.
+
+Dans notre cas, nous avonsdécidé de l'utiliser pour la sauvegarde de notre jeu. Nous souhaiterions laisser la possibilité de changer le format de sauvegarde tout en restant ouvert à l'extention et fermé à la modification ; ce pattern est donc tout indiqué.
+
+Nous l'avons implémenté de cette façon : 
+
+![Diagramme3 drawio](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/cde8e2e9-311b-483a-b493-1b1a520482ac)
+
+Ainsi, le comportement actuel est de sauvegarder grâces aux outils de Unity, mais dans le cas où l'on souhaiterais créer une petite librairie avec d'autres types de sauvegarde (xml, json etc...) cela serait possible sans modification grâce à cette injection de dépendance.
+
 ### **Façade**
 
 ### **Observer/Observable**
