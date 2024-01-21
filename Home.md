@@ -84,8 +84,8 @@ Chaque object graphique (onglet `Hierarchy`) peut posséder plusieurs scripts (v
 Certaines directives C# permettent de rendre les attributs éditables dans l'inspecteur :  
 
 <p float="left">
-    <img src="https://github.com/B3njaminV/unity-tower-defense/assets/62748084/7aa4a919-5887-48a8-89f4-7d7f940ca4a7" width="500"/>
-    <img src="https://github.com/B3njaminV/unity-tower-defense/assets/62748084/979bf2c9-c502-4bcc-9b6b-18da9f55c277" width="500"/>
+    <img src="https://github.com/B3njaminV/unity-tower-defense/assets/62748084/7aa4a919-5887-48a8-89f4-7d7f940ca4a7" width="400"/>
+    <img src="https://github.com/B3njaminV/unity-tower-defense/assets/62748084/979bf2c9-c502-4bcc-9b6b-18da9f55c277" width="400"/>
 </p>
 
 
