@@ -42,6 +42,12 @@ Liste des fonctionnalités implémentées :
 * Gestion de sauvegarde du dernier niveau achevé
 * possibilité de réinitialiser la sauvegarde
 
+Voici maintenant quelques visuels du jeu : 
+
+![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/48d590dc-9e1d-474b-9604-35a5944a21bb)
+![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/767bba35-dc8e-46a1-9fbc-2e617d259501)
+
+
 ## Présentation globale d'Unity
 
 ## Les design patterns utilisés par Unity
