@@ -131,6 +131,20 @@ Il peut être utile d'utiliser ce patron quand le comportement d'un objet dépen
 
 ![State-pattern](https://github.com/B3njaminV/unity-tower-defense/assets/41966770/853848fa-3098-4684-aa35-80347cefc62d)
 
+Dans notre cas, nous avons décidé d'implémenter ce patron pour la gestion des musiques du jeu pour plusieurs raisons :
+
+1 - Modularité :
+Chaque état (MainSong, MenuSong, GameOverSong) encapsule son propre comportement spécifique à la musique. Chaque état joue une musique spécifique et dans un contexte spécifique (en boucle ou non). Cela rend le code plus modulaire, c'est à dire qu'il sera beaucoup plus facile d'apdapter chacun des états s'ils venaient à évoluer par le futur. On peut imaginer par exemple, que la musique de fin ne se lancera plus qu'une seule fois, et ne sera plus jouer en boucle.
+
+2 - Facilité d'extension :
+Si l'on souhaite un jour ajouter une nouvelle musique, c'est à dire un nouvel état, cela pourra se faire en créant simplement une nouvelle classe qui implémente l'interface IAudioState.
+
+3 - Encapsulation :
+Chaque classe (MainSong, MenuSong, GameOverSong) encapsule son propre comportement et ses propres méthodes Play, ce qui évite d'avoir l'intégralité du code dans la classe AudioManager et d'utiliser des conditions pour lancer telle ou telle musique à un moment du jeu. Le code est plus clair et plus facile à comprendre.
+
+4 - Changements dynamiques :
+On peut basculer dynamiquement le comportement d'un objet en fonction de son état, ce qui est d'autant plus pratique notamment lorsque l'on veut passer d'un état à un autre comme par exemple, de la musique principale à la musique du menu en fonction des évènement en jeu (Action du bouton play, Collision donc fin du jeu.
+
 ### Strategie
 
 ### Façade
