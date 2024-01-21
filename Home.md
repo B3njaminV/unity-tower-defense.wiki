@@ -102,7 +102,14 @@ Certaines directives C# permettent de rendre les attributs éditables dans l'ins
 
 ## Les design patterns utilisés par Unity
 
-## 
+Unity est un moteur de jeux qui utilise différents design patterns pour organiser et structurer son code. Les design patterns sont des solutions générales à des problèmes courants rencontrés en ingénierie logicielle. Ils ne sont pas des solutions prêtes à l'emploi, mais des outils supplémentaires qui peuvent aider à créer des applications plus grandes, plus scalables et plus faciles à maintenir.
+
+Parmi les design patterns que Unity utilise, on peut citer :
+
+- **Le pattern de création d'objets (factory pattern)** : Ce pattern permet de créer des objets de différentes classes sans avoir à connaître les détails de leur construction. Par exemple, Unity utilise le factory pattern pour créer des instances de différents types d'objets graphiques, comme des sprites, des textures, des caméras, etc.
+- **Le pool d'objets (object pool)** : Ce pattern permet de réutiliser les objets créés une seule fois au lieu de les créer et les détruire à chaque appel. Par exemple, Unity utilise le pool d'objets pour gérer la mémoire et la performance liées aux objets graphiques.
+- **Le singleton (singleton pattern)** : Ce pattern permet de garantir qu'une classe n'a qu'une seule instance dans l'application. Par exemple, Unity utilise le singleton pour gérer la configuration du moteur et éviter les conflits entre les différentes instances.
+- **Le command (command pattern)** : Ce pattern permet de encapsuler une action dans un objet indépendant du contexte. Par exemple, Unity utilise le command pour exécuter une action sur un objet graphique sans avoir à connaître son état ou ses propriétés.
 
 ## Notions générales de MVC
 Ce projet respect la notion de modèle-vue-contrôleur (MVC), qui est un modèle architectural qui divise l'application en 3 composants :
