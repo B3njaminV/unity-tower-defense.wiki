@@ -5,5 +5,5 @@
 4. [Notions générales de MVC](#notions-générales-de-mvc)
 5. [Le MVC sous Unity](#le-mvc-sous-unity)
 6. [Design-patterns implémentés](#design-patterns-implémentés)
-7. [Points techniques intéressants]
-8. [Ressources extérieures utilisées]
+7. [Points techniques intéressants](#points-techniques-intéressants)
+8. [Ressources extérieures utilisées](#ressources-extérieures-utilisées)
