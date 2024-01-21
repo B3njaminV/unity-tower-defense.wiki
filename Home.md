@@ -19,9 +19,28 @@ Le choix de la technologie étant libre, nous avons décidé de choisir Unity (C
 4. [Notions générales de MVC](#notions-générales-de-mvc)
 5. [Le MVC sous Unity](#le-mvc-sous-unity)
 6. [Design-patterns implémentés](#design-patterns-implémentés)
+7. [Points techniques intéressants]
+8. [Ressources extérieures utilisées]
 
 
 ## Présentation du jeu
+
+L'idée de base de notre jeu est de recréer assez fidèlement le jeu video très connu "Plantes vs Zombies".
+Le principe du jeu est de disposer des Plantes devant sa maison afin de lutter contre les zombies.  
+
+Dans ce jeu, les zombies avancent en ligne droite sur l'une des 5 allées du jardin et les plantes tirent elles-aussi en ligne.  
+Certaines plantes permettent de générer des ressources afin de continuer à pouvoir poser des défenses. L'intérêt stratégique du jeu est donc cette balance entre investissement des ressources dans la production et défense efficace du territoire.
+
+Liste des fonctionnalités implémentées : 
+* menu principal
+* musiques d'ambiances
+* Création de 8 niveaux de difficulté croissante
+* 4 types de plantes
+* 3 types de zombies
+* Animations des plantes (par défaut, tire, création de ressource)
+* Animaion des zombies (marche, attaque, mort)
+* Gestion de sauvegarde du dernier niveau achevé
+* possibilité de réinitialiser la sauvegarde
 
 ## Présentation globale d'Unity
 
