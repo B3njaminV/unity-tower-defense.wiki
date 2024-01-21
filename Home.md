@@ -128,7 +128,7 @@ Chaque élément physique du jeu (`GameObject`) peut être controllé à l'aide 
 
 C'est ainsi que nous avons mis en place cette architecture, par exmple avec les **plantes**, les **zombies** et la gestion de leur **vie** : 
 
-
+![Diagramme drawio (1)](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/4feb0a5a-f3a2-42ef-91a8-f9ccb824c6a3)
 
 ## Design-patterns implémentés
 Dans le cadre de ce projet, plusieurs patterns (ou patrons) ont été mis en œuvre pour résoudre des problèmes spécifiques et améliorer la conception globale.
