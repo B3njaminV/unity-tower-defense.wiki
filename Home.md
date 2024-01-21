@@ -209,9 +209,13 @@ Ici, nous avons créé une class `SO_Scenario` (ScriptableObject) qui permet de 
 
 Concrètement, une fois ceci implémenté, il était très rapide de créer de nouveaux niveaux. Exemple avec le niveau 3 :  
 
-<img src="https://github.com/B3njaminV/unity-tower-defense/assets/62748084/d7fd325b-df88-45d2-aa7e-eff38d1022a0" width=300 />
+<img src="https://github.com/B3njaminV/unity-tower-defense/assets/62748084/d7fd325b-df88-45d2-aa7e-eff38d1022a0" width=450 />
 
 ### L'aléatoire dans les niveaux
+
+L'aléatoire des niveaux a également été sujet à réflexion afin de garantir une difficulté identique du niveau à chaque lancement sans donner une impression de redondance.
+
+La méthode retenue a donc été de scripter entièrement chaque niveau mais de mélanger l'ordre des lignes aléatoirement dans le script permettant de faire apparître les zombies. De cette manière, le difficulté est conservée (toujours les mêmes groupes de zombies sur la même ligne) mais on ne peut pas prédire l'index des lignes.
 
 ## Ressources extérieures utilisées
 
