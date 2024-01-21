@@ -198,6 +198,21 @@ Il fallait donc un moyen d'abonner leur comportement aux evênements de leurs po
 
 ## Points techniques intéressants
 
+### Création de scénarios
+
+Afin d'établir différents niveaux, nous avons utilisé les `ScriptableObjects` de Unity qui permettent de sérialiser des jeux de données pour une classe et des pouvoir les éditer très facilement dans l'éditeur.  
+
+Ici, nous avons créé une class `SO_Scenario` (ScriptableObject) qui permet de décrire un niveau avec : 
+* le nombre de ressources de départ
+* les plantes disponibles sur l'interface et leur prix
+* chaque apparition de Zombie avec sa ligne et le nombre de seconde écoulé depuis le lançement du niveau.
+
+Concrètement, une fois ceci implémenté, il était très rapide de créer de nouveaux niveaux. Exemple avec le niveau 3 :  
+
+![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/d7fd325b-df88-45d2-aa7e-eff38d1022a0)
+
+### L'aléatoire dans les niveaux
+
 ## Ressources extérieures utilisées
 
 Plusieurs ressources extérieures ont été utilisées afin d'accélérer le développement et nous remercions leurs auteurs : 
