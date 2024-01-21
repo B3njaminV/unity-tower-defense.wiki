@@ -54,22 +54,22 @@ Bienvenue dans l'univers captivant d'Unity, l'un des moteurs de jeux les plus po
 
 Voici les principaux atouts de cette technologie :
 
-1. Interface Intuitive et Conviviale : 
+* **1. Interface Intuitive et Conviviale** : 
 Unity se distingue par son interface utilisateur intuitive qui facilite la prise en main, même pour les développeurs novices. Grâce à un éditeur visuel convivial, il est possible de manipuler les éléments du jeu en temps réel, accélérant ainsi le processus de développement et permettant une itération rapide.
 
-2. Multiplateforme :
+* **2. Multiplateforme** :
 L'un des atouts majeurs d'Unity est sa capacité à déployer des jeux sur une multitude de plateformes. Que ce soit sur PC, consoles, appareils mobiles, réalité virtuelle ou augmentée, Unity offre une portabilité exceptionnelle, cela permet aux développeurs de toucher un large public sans avoir à réécrire le code à partir de zéro.
 
-3. Moteur Graphique Puissant :
+* **3. Moteur Graphique Puissant** :
 Unity propose un moteur graphique de pointe qui permet la création de jeux aussi bien en 2D qu'en 3D. Avec un rendu réaliste, des effets visuels avancés et un support pour les dernières technologies graphiques.
 
-4. Moteur Physique Robuste :
+* **4. Moteur Physique Robuste** :
 Unity intègre un moteur physique robuste qui permet la simulation réaliste du mouvement, des collisions et des interactions dans le monde virtuel du jeu. Que ce soit pour des simulations de véhicules, des effets de physique avancés ou des interactions environnementales, le moteur physique d'Unity offre des possibilités étendues pour créer des expériences de jeu authentiques.
 
-5. Scripting avec C# :
+* **5. Scripting avec C#** :
 Unity utilise le langage de programmation C# pour le scripting, offrant une syntaxe moderne. Cela simplifie le développement et permet aux développeurs d'utiliser un langage populaire et bien documenté.
 
-6. Communauté Active :
+* **6. Communauté Active** :
 Rejoindre la communauté Unity signifie bénéficier du support constant de millions de développeurs. Les forums, les tutoriels et les ressources en ligne abondent, offrant une assistance précieuse pour résoudre des problèmes spécifiques et élargir ses compétences.
 
 En résumé, Unity est bien plus qu'un simple moteur de jeux ; c'est une plateforme complète qui encourage la créativité, facilite le développement multiplateforme et offre des fonctionnalités avancées pour concrétiser ses idées de jeux les plus ambitieuses.
