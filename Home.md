@@ -126,9 +126,14 @@ Toutes ces spécificités rendent l'archutecture MVC difficilement applicable en
 Pour notre projet, nous avons donc fait des recherches sur la possibilité d'utiliser un MVC sous Unity, et ceci se présente comme tel : 
 Chaque élément physique du jeu (`GameObject`) peut être controllé à l'aide d'un model, d'une vue et d'un controller, mais puisque la vue est entièrement gérée par le moteur, le script de vue servira à toute interaction avec les autres composants de l'objet. (modification du composant `Transform` pour changer la rotation, du omposant `RigidBody` pour lui appliquer une force ou un déplacement etc.).
 
-C'est ainsi que nous avons mis en place cette architecture, par exmple avec les **plantes**, les **zombies** et la gestion de leur **vie** : 
+C'est ainsi que nous avons mis en place cette architecture, par exmple avec les **plantes**, les **zombies** : 
 
-![Diagramme drawio (1)](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/4feb0a5a-f3a2-42ef-91a8-f9ccb824c6a3)
+![Diagramme drawio (2)](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/a2d077d0-bf5e-45ae-880f-9d3383852721)
+
+Ou encore la gestion de leur **vie** : 
+
+![Diagramme2 drawio](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/77aad6f3-49f1-42d8-96e7-f0c36f51d01c)
+
 
 ## Design-patterns implémentés
 Dans le cadre de ce projet, plusieurs patterns (ou patrons) ont été mis en œuvre pour résoudre des problèmes spécifiques et améliorer la conception globale.
