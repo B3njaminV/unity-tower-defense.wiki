@@ -110,12 +110,25 @@ Parmi les design patterns que Unity utilise, on peut citer :
 - **Le command (command pattern)** : Ce pattern permet de encapsuler une action dans un objet indépendant du contexte. Par exemple, Unity utilise le command pour exécuter une action sur un objet graphique sans avoir à connaître son état ou ses propriétés.
 
 ## Notions générales de MVC
-Ce projet respect la notion de modèle-vue-contrôleur (MVC), qui est un modèle architectural qui divise l'application en 3 composants :
+
+MVC est un modèle architectural selon lequel une application doit être divisée en trois composants : 
+
 - **Modèle (Model):** Représente les données et la logique métier.
-- **Vue (View):** Gère l'affichage des données et communique avec le modèle.
-- **Contrôleur (Controller):** Gère les entrées utilisateurs et met à jour le modèle et la vue.
+- **Vue (View):** Gère l'affichage des données à l'utilisateur
+- **Contrôleur (Controller):** Gère les entrées utilisateurs et fait le lien entre le model et la vue.
 
 ## Le MVC sous Unity
+
+L'ecosystème d'Unity est d'un niveau d'abstraction très élevé et est imaginé pour que chaque élément visuel du jeu soit créé dans l'éditeur sous forme de `GameObject`. Ce dernier aura ensuite des composants dont certains sont gérés par le moteur graphique et physique et d'autres seront entièrement écrits par le développeur.
+
+Toutes ces spécificités rendent l'archutecture MVC difficilement applicable en tant que tel et nécéssite une petite adaptation sémentique.
+
+Pour notre projet, nous avons donc fait des recherches sur la possibilité d'utiliser un MVC sous Unity, et ceci se présente comme tel : 
+Chaque élément physique du jeu (`GameObject`) peut être controllé à l'aide d'un model, d'une vue et d'un controller, mais puisque la vue est entièrement gérée par le moteur, le script de vue servira à toute interaction avec les autres composants de l'objet. (modification du composant `Transform` pour changer la rotation, du omposant `RigidBody` pour lui appliquer une force ou un déplacement etc.).
+
+C'est ainsi que nous avons mis en place cette architecture, par exmple avec les **plantes**, les **zombies** et la gestion de leur **vie** : 
+
+
 
 ## Design-patterns implémentés
 Dans le cadre de ce projet, plusieurs patterns (ou patrons) ont été mis en œuvre pour résoudre des problèmes spécifiques et améliorer la conception globale.
