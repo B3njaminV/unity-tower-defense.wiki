@@ -3,7 +3,7 @@
 ## Introduction
 
 ## Table des matières
-1. [Présentation du jeu](#presentation-du-jeu)
+1. [Présentation du jeu](#présentation-du-jeu)
 2. [Présentation globale d'Unity]
 3. [Les design patterns utilisés par Unity]
 4. [Notions générales de MVC](#notions-générales-de-mvc)
