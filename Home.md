@@ -181,11 +181,11 @@ Ainsi, le comportement actuel est de sauvegarder grâces aux outils de Unity, ma
 
 ### **Façade**
 
-Une façade est une classe qui procure une interface simple vers un sous-système complexe de parties mobiles. Les fonctionnalités proposées par la façade seront plus limitées qu'en interagissant directement avec le système global.
+Une façade est une classe qui procure une interface simple vers un système complexe. Les fonctionnalités proposées par la façade seront plus limitées qu'en interagissant directement avec le système global.
 
 Dans notre cas, nous avons logiquement opté pour la façade afin de dissocier nos classes de sauvegarde, que nous souhaitons garder génériques, de la manière pratique de sauvegarder notre partie. C'est donc notre façade qui gère l'injection de dépendance du type de sauvegarde.
 
-![Diagramme3 drawio (1)](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/dcb3edb3-0660-416a-9f49-b42f5eb1c023)
+![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/1281c179-4af0-4a25-b442-04f0e5650ec6)
 
 ### **Observer/Observable**
 
