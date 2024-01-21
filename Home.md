@@ -9,10 +9,8 @@
 4. [Notions générales de MVC](#notions-générales-de-mvc)
 5. [Le MVC sous Unity](#le-mvc-sous-unity)
 6. [Design-patterns implémentés](#design-patterns-implémentés)
-    1. [Singleton](#singleton)
-    2. [Etat](#etat)
-    3. [Strategie](#strategy)
-    3. [Builder](#builder)
+
+
 ## Présentation du jeu
 
 ## Présentation globale d'Unity
@@ -43,5 +41,7 @@ Il peut être utile d'utiliser ce patron quand le comportement d'un objet dépen
 
 ### Strategie
 
-### Builder
+### Façade
+
+### Observer/Observable
 
