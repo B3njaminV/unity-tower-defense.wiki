@@ -5,10 +5,10 @@
 ## Table des matières
 1. [Présentation du jeu](#présentation-du-jeu)
 2. [Présentation globale d'Unity](#présentation-globale-dunity)
-3. [Les design patterns utilisés par Unity]
+3. [Les design patterns utilisés par Unity](#les-design-patterns-utilisés-par-unity)
 4. [Notions générales de MVC](#notions-générales-de-mvc)
-5. [Le MVC sous Unity]
-6. [Design-patterns implémentés](#patrons-de-conception)
+5. [Le MVC sous Unity](#le-mvc-sous-unity)
+6. [Design-patterns implémentés](#design-patterns-implémentés)
     1. [Singleton](#singleton)
     2. [Etat](#etat)
     3. [Strategie](#strategy)
