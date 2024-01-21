@@ -137,7 +137,7 @@ Ou encore la gestion de leur **vie** :
 ## Design-patterns implémentés
 Dans le cadre de ce projet, plusieurs patterns (ou patrons) ont été mis en œuvre pour résoudre des problèmes spécifiques et améliorer la conception globale.
 
-### Singleton
+### **Singleton**
 Le patron singleton permet de garantir qu'une classe n'a qu'une seule instance et fournir un point d'accès de type global à cette classe.
 Dans le cadre de notre jeu, c'est le `GameManager` qui en est un.
 
@@ -147,7 +147,7 @@ Effectivement, c'est un des seuls éléments qui doit rester chargé dans les di
 
 On peut observer que les mécanisme est dans  la méthode `Awake` éxécutée automatiquement par le moteur Unity juste après la création de l'instance. La mention `DontDestroyOnLoad()` permet de conserver cette instance entre les différentes scènes. 
 
-### Etat
+### **Etat**
 Le patron état permet à un objet de modifier son comportement, quand son état interne change. Tout se passe comme si l'objet changeait de classe.
 Il peut être utile d'utiliser ce patron quand le comportement d'un objet dépend de son état, et que son comportement doit changer dynamiquement en fonction de cet état.
 
@@ -167,11 +167,11 @@ Chaque classe (MainSong, MenuSong, GameOverSong) encapsule son propre comporteme
 4 - Changements dynamiques :
 On peut basculer dynamiquement le comportement d'un objet en fonction de son état, ce qui est d'autant plus pratique notamment lorsque l'on veut passer d'un état à un autre comme par exemple, de la musique principale à la musique du menu en fonction des évènement en jeu (Action du bouton play, Collision donc fin du jeu.
 
-### Strategie
+### **Strategie**
 
-### Façade
+### **Façade**
 
-### Observer/Observable
+### **Observer/Observable**
 
 ## Points techniques intéressants
 
