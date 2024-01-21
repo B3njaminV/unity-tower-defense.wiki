@@ -209,7 +209,7 @@ Ici, nous avons créé une class `SO_Scenario` (ScriptableObject) qui permet de 
 
 Concrètement, une fois ceci implémenté, il était très rapide de créer de nouveaux niveaux. Exemple avec le niveau 3 :  
 
-![image](https://github.com/B3njaminV/unity-tower-defense/assets/62748084/d7fd325b-df88-45d2-aa7e-eff38d1022a0)
+<img src="https://github.com/B3njaminV/unity-tower-defense/assets/62748084/d7fd325b-df88-45d2-aa7e-eff38d1022a0" width=300 />
 
 ### L'aléatoire dans les niveaux
 
